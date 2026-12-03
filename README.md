@@ -108,6 +108,9 @@ print("Output Power:", Pin-loss, "dBm")
 print("Insertion Loss:", loss, "dB")
 ```
 
+## Tabulation
+<img width="1280" height="710" alt="image" src="https://github.com/user-attachments/assets/b0d68560-5686-4f4b-a672-3e4eacfeadf9" />
+
 
 ## Output
 <img width="567" height="455" alt="image" src="https://github.com/user-attachments/assets/a92f9b3d-0b7a-4bb1-99be-3ca4f2eb14a9" />
